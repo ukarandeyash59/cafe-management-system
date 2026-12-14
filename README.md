@@ -11,12 +11,12 @@
 6.  bunty
 7.  sumit
 ## menu
-- momos 200,
-- pizza 230,
-- passta 300,
-- franch fry 120,
-- crispy fry 160,
-- veg sandviz 220,
-- non-pizza 400,
-- big-size pizza 700
+- momos = 200,
+- pizza = 230,
+- passta = 300,
+- franch fry = 120,
+- crispy fry = 160,
+- veg sandviz = 220,
+- non-pizza = 400,
+- big-size pizza = 700
   
