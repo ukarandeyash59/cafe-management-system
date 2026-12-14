@@ -17,8 +17,8 @@
 3. ![- passta = 300,](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRw8eQaqwt-On_DNwXk5RtKTJeVWg670cSTKkRQkuBlNw&s=10)
 
 4. ![- franch fry = 120,](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0FLzsMxrxzzenUrzkH7bWa0EqV6mL2hll5Q5vCBGOSo6WLM0jwLGN5Tk&s=10)
-- crispy fry = 160,
-- veg sandviz = 220,
-- non-pizza = 400,
-- big-size pizza = 700
+5. ![- crispy fry = 160,](https://www.recipetineats.com/tachyon/2022/09/Fries-with-rosemary-salt_1.jpg)
+6. ![- veg sandwich = 220,](https://www.indianhealthyrecipes.com/wp-content/uploads/2022/03/veg-grilled-sandwich-recipe.jpg)
+7. ![- non-pizza = 400,](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSv5ueCMc1fy_Yh_458JofUsKCQnfyAjlTDd1tNjM2DMgqT6ryTX6vdNfK7&s=10)
+8. ![- big-size pizza = 700](https://images.dominos.co.in/nextgen-catalog/media/prod/Dominos/HomeProductV1/201ae372-a245-48eb-95e3-68daeb4d4a65_BBPCBVxHomeProduct.webp)
   
