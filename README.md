@@ -11,10 +11,10 @@
 6.  bunty
 7.  sumit
 ## menu
-- momos = 200,
-- pizza = 230,
-- passta = 300,
-- franch fry = 120,
+![- momos = 200,](https://www.google.com/imgres?q=momo&imgurl=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fa%2Fa1%2FMomo_nepal.jpg%2F1280px-Momo_nepal.jpg%3Futm_source%3Dhi.wikipedia.org%26utm_campaign%3Dindex%26utm_content%3Dthumbnail&imgrefurl=https%3A%2F%2Fhi.wikipedia.org%2Fwiki%2F%25E0%25A4%25AE%25E0%25A5%258B%25E0%25A4%25AE%25E0%25A5%258B&docid=nkXRbya-cisavM&tbnid=DXnVCqBMk2HqXM&vet=12ahUKEwiI09vnm9KYAxU8XWwGHfhGI7EQnPAOegQIJxAA..i&w=1280&h=934&hcb=2&ved=2ahUKEwiI09vnm9KYAxU8XWwGHfhGI7EQnPAOegQIJxAA)
+![- pizza = 230,](https://cdn.uengage.io/uploads/66344/image-DLP3Z8-1767789926.png)
+![- passta = 300,](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRw8eQaqwt-On_DNwXk5RtKTJeVWg670cSTKkRQkuBlNw&s=10)
+![- franch fry = 120,](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0FLzsMxrxzzenUrzkH7bWa0EqV6mL2hll5Q5vCBGOSo6WLM0jwLGN5Tk&s=10)
 - crispy fry = 160,
 - veg sandviz = 220,
 - non-pizza = 400,
